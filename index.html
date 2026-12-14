@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>在你眼里，井悠然是什么样的人？</title>
+<meta name="description" content="选一个吧，我都明白的。">
+<meta property="og:title" content="在你眼里，井悠然是什么样的人？">
+<meta property="og:description" content="选一个吧，我都明白的。">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{
+    min-height:100vh;background:#1a1714;color:#e8ddd3;
+    font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+    display:flex;align-items:center;justify-content:center;padding:24px;
+    transition:background .6s ease;
+  }
+  .card{
+    max-width:420px;width:100%;text-align:center;
+    background:rgba(255,255,255,.02);
+    padding:30px 24px;
+    border-radius:24px;
+    border:1px solid rgba(255,255,255,.05);
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+  }
+  h1{font-size:1.4rem;font-weight:400;line-height:1.6;color:#e3d7c9;margin-bottom:28px;letter-spacing:.5px}
+  
+  .choices{display:flex;flex-direction:column;gap:14px;margin-bottom:20px}
+
+  /* 使用 details 保证任何环境都能点开 */
+  details{
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+    border-radius:16px;text-align:left;overflow:hidden;
+    transition:all .3s ease;
+  }
+  details[open]{
+    background:rgba(255,255,255,.07);
+    border-color:rgba(232,184,154,.3);
+  }
+  summary{
+    list-style:none;cursor:pointer;
+    padding:16px;font-size:1.05rem;color:#d8cbbc;
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    line-height:1.4;font-weight:500;letter-spacing:1px;
+    transition:color .3s;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::marker{display:none}
+  summary:active{background:rgba(255,255,255,.05)}
+  
+  details[open] summary{
+    color:#e8b89a;
+    border-bottom:1px solid rgba(255,255,255,.05);
+  }
+  
+  .content{
+    padding:16px;font-size:1rem;line-height:1.6;color:#c9bdb0;text-align:center;
+    animation:fade .4s ease;
+  }
+  @keyframes fade{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
+
+  .special-reply{
+    color:#e8b89a;
+    font-size:.95rem;
+    line-height:1.7;
+    padding: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>在你眼里，<br>井哥是什么样的人？</h1>
+
+  <div class="choices">
+    <!-- 选项1 -->
+    <details>
+      <summary>爸爸</summary>
+      <div class="content">
+        <p class="special-reply">真乖。</p>
+      </div>
+    </details>
+
+    <!-- 选项2 -->
+    <details>
+      <summary>主人</summary>
+      <div class="content">
+        <p class="special-reply">真乖。</p>
+      </div>
+    </details>
+
+    <!-- 选项3 -->
+    <details>
+      <summary>老公</summary>
+      <div class="content">
+        <p class="special-reply">真乖。</p>
+      </div>
+    </details>
+
+    <!-- 选项4 -->
+    <details>
+      <summary>小狗</summary>
+      <div class="content">
+        <p class="special-reply">是知道你不好意思选，<br>但我明白你还是把我当主人。</p>
+      </div>
+    </details>
+  </div>
+</div>
+</body>
+</html>
